@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe: Redes e Interconexión en Teleprocesos</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            margin: 40px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px 40px;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        p {
+            text-align: justify;
+        }
+        ul, ol {
+            padding-left: 40px;
+        }
+        
+        /* --- ESTILOS DE ENCABEZADO --- */
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+        h2 {
+            font-size: 20px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+        h3 {
+            font-size: 18px;
+            font-style: italic;
+            margin-top: 25px;
+        }
+
+        /* --- ESTILOS DEL ÍNDICE DINÁMICO --- */
+        .toc {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 10px 20px;
+            margin-bottom: 30px;
+        }
+        .toc h3 {
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+            font-style: normal;
+            margin-top: 5px;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc li a {
+            text-decoration: none;
+            color: #0056b3;
+            font-weight: bold;
+        }
+        .toc li a:hover {
+            text-decoration: underline;
+            color: #000;
+        }
+        
+        /* --- ESTILOS DE BIBLIOGRAFÍA Y ENLACES --- */
+        .fuentes ul {
+            list-style-type: disc;
+        }
+        .fuentes a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        .fuentes a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- ESTILOS DEL PIE DE PÁGINA --- */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
+            font-size: 14px;
+            color: #777;
+        }
+        .footer a {
+            color: #555;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+            color: #000;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="container">
+        
+        <div class="header">
+            <h1>Informe Académico</h1>
+            <p><strong>Nombre:</strong> Barbara Chacin</p>
+            <p><strong>Cédula:</strong> 316929183</p>
+            <p><strong>Asignatura:</strong>Teleprocesos</p>
+            <p><strong>Fecha:</strong> 29 de Noviembre de 2025</p>
+        </div>
+
+        <div class="toc">
+            <h3>Índice de Contenido</h3>
+            <ul>
+                <li><a href="#intro">1. Introducción: La Infraestructura del Teleproceso</a></li>
+                <li><a href="#clasificacion">2. Clasificación de Redes de Datos</a>
+                    <ul>
+                        <li><a href="#lan">2.1. LAN (Red de Área Local)</a></li>
+                        <li><a href="#wan">2.2. WAN (Red de Área Amplia)</a></li>
+                    </ul>
+                </li>
+                <li><a href="#interconexion">3. Dispositivos y Servicios de Interconexión</a>
+                    <ul>
+                        <li><a href="#routers">3.1. Routers y Enrutamiento</a></li>
+                        <li><a href="#gateways">3.2. Gateways (Pasarelas)</a></li>
+                    </ul>
+                </li>
+                <li><a href="#acceso-remoto">4. Tecnologías de Acceso Remoto</a>
+                    <ul>
+                        <li><a href="#vpn">4.1. VPN (Red Privada Virtual)</a></li>
+                        <li><a href="#escritorio">4.2. RDP y SSH (Control Remoto)</a></li>
+                    </ul>
+                </li>
+                <li><a href="#seguridad">5. Seguridad en el Acceso Remoto</a></li>
+                <li><a href="#conclusion">6. Conclusión</a></li>
+                <li><a href="#fuentes">7. Fuentes y Bibliografía</a></li>
+            </ul>
+        </div>
+        <h2 id="intro">1. Introducción: La Infraestructura del Teleproceso</h2>
+        <p>
+            El teleproceso se define como el procesamiento de datos a distancia. Sin embargo, para que los datos viajen desde una terminal remota hasta un servidor central, se requiere una infraestructura física y lógica robusta. Esta infraestructura está compuesta por <strong>redes de computadoras</strong> y <strong>servicios de interconexión</strong>. El objetivo de este informe es analizar cómo se estructuran estas redes y qué tecnologías específicas permiten el acceso remoto seguro y eficiente, pilar fundamental de la computación moderna y el trabajo distribuido.
+        </p>
+        
+        <h2 id="clasificacion">2. Clasificación de Redes de Datos</h2>
+        <p>
+            Para entender el teleproceso, primero debemos clasificar las redes según su alcance geográfico, ya que esto dicta la tecnología de transmisión utilizada.
+        </p>
+
+        <h3 id="lan">2.1. LAN (Red de Área Local)</h3>
+        <p>
+            Es la red que conecta dispositivos en un área geográfica limitada, como una oficina, un edificio o un hogar.
+            <br><strong>Importancia en Teleprocesos:</strong> Es el punto de origen y destino. La terminal del usuario suele estar en una LAN, y los servidores de la empresa también residen en una LAN (o VLAN) dentro de un centro de datos. Se caracterizan por alta velocidad y baja latencia.
+        </p>
+
+        <h3 id="wan">2.2. WAN (Red de Área Amplia)</h3>
+        <p>
+            Es la red que interconecta múltiples LANs a través de grandes distancias geográficas (ciudades, países o continentes). Internet es la WAN más grande del mundo.
+            <br><strong>Importancia en Teleprocesos:</strong> Es el medio de transporte principal. El teleproceso ocurre cuando los datos salen de la LAN local y viajan por la WAN para llegar al sistema central. Utiliza tecnologías como Fibra Óptica, Enlaces Satelitales o MPLS.
+        </p>
+        
+        <h2 id="interconexion">3. Dispositivos y Servicios de Interconexión</h2>
+        <p>
+            Las redes dispares no pueden hablar entre sí sin dispositivos intermediarios inteligentes que dirijan el tráfico.
+        </p>
+        
+
+[Image of network topology with routers and switches]
+
+
+        <h3 id="routers">3.1. Routers y Enrutamiento</h3>
+        <p>
+            El <strong>Router (Enrutador)</strong> es el dispositivo fundamental de la interconexión WAN. Su función es determinar la mejor ruta para que un paquete de datos viaje desde la red de origen hasta la red de destino.
+            <br>Actúa como un "director de tráfico" en las intersecciones de las redes, leyendo las direcciones IP y decidiendo por cuál cable enviar la información para que llegue más rápido o de forma más segura.
+        </p>
+
+        <h3 id="gateways">3.2. Gateways (Pasarelas)</h3>
+        <p>
+            Un <strong>Gateway</strong> es un punto de red que actúa como entrada a otra red. A menudo es un router, pero el término implica una "traducción". En el teleproceso, el Gateway es la puerta que permite que una red privada (la de una oficina) salga a la red pública (Internet) para comunicarse con el mundo exterior.
+        </p>
+
+        <h2 id="acceso-remoto">4. Tecnologías de Acceso Remoto</h2>
+        <p>
+            El acceso remoto es la aplicación práctica del teleproceso: la capacidad de un usuario para conectarse a los servicios de una red privada desde una ubicación externa.
+        </p>
+
+        <h3 id="vpn">4.1. VPN (Red Privada Virtual)</h3>
+        <p>
+            La <strong>VPN</strong> es la tecnología estándar para el teleproceso corporativo seguro.
+            <br><strong>Funcionamiento:</strong> Crea un "túnel" cifrado a través de una red pública (Internet). Aunque los datos viajan por la infraestructura pública, están encriptados, por lo que son invisibles para terceros. Para el usuario, es como si estuviera conectado físicamente a la red de la oficina mediante un cable virtual larguísimo.
+        </p>
+        
+
+[Image of VPN tunnel diagram]
+
+
+        <h3 id="escritorio">4.2. RDP y SSH (Control Remoto)</h3>
+        <p>
+            Son protocolos que permiten controlar una máquina a distancia:
+        </p>
+        <ul>
+            <li><strong>RDP (Remote Desktop Protocol):</strong> Interfaz Gráfica. Permite al usuario ver el escritorio de Windows del servidor remoto y usar el mouse y teclado como si estuviera sentado frente a él.</li>
+            <li><strong>SSH (Secure Shell):</strong> Interfaz de Texto. Es el estándar para administrar servidores Linux/Unix. Permite enviar comandos de texto encriptados para configurar servidores, desplegar aplicaciones o gestionar archivos de forma remota y segura.</li>
+        </ul>
+
+        <h2 id="seguridad">5. Seguridad en el Acceso Remoto</h2>
+        <p>
+            Abrir una red al acceso remoto introduce riesgos. Por ello, los servicios de interconexión deben incluir capas de seguridad obligatorias:
+        </p>
+        <ul>
+            <li><strong>Firewall (Cortafuegos):</strong> Es un dispositivo (o software) que inspecciona todo el tráfico entrante y saliente. Decide qué permitir y qué bloquear basándose en reglas predefinidas (ej. "bloquear todo el tráfico excepto el que venga por el puerto de la VPN").</li>
+            <li><strong>Autenticación Multifactor (MFA):</strong> Garantiza que el usuario remoto es quien dice ser, pidiendo no solo contraseña, sino un segundo código (ej. en el celular).</li>
+        </ul>
+
+        <h2 id="conclusion">6. Conclusión</h2>
+        <p>
+            Los servicios de interconexión y acceso remoto son los que hacen posible la globalización digital. La combinación de redes WAN robustas, dispositivos de enrutamiento inteligentes y protocolos de seguridad como VPN y SSH, permite que el concepto teórico de "teleproceso" se convierta en una realidad operativa, permitiendo a las organizaciones funcionar de manera descentralizada, eficiente y segura sin importar las barreras geográficas.
+        </p>
+        
+        <h2 id="fuentes">7. Fuentes y Bibliografía</h2>
+        <div class="fuentes">
+            <ul>
+                <li>Tanenbaum, A. S., & Wetherall, D. J. (2011). <em>Computer Networks</em> (5th ed.). Prentice Hall.</li>
+                <li>Cisco Systems. (2024). <em>Internetworking Technologies Handbook</em>.</li>
+                <li>
+                    <a href="https://es.wikipedia.org/wiki/Red_privada_virtual" target="_blank">
+                        Wikipedia: Red Privada Virtual (VPN)
+                    </a> (Consulta: 29 de noviembre de 2025)
+                </li>
+            </ul>
+        </div>
+        <div class="footer">
+            <p><a href="#top">Volver al inicio</a></p>
+            <p>Fin del Informe.</p>
+        </div>
+    </div>
+
+</body>
+</html>
